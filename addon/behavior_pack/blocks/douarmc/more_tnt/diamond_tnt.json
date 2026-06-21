@@ -1,0 +1,47 @@
+{
+    "format_version": "1.26.20",
+    "minecraft:block": {
+        "description": {
+            "identifier": "douarmc_more_tnt:diamond_tnt",
+            "menu_category": {
+                "category": "items",
+                "group": "douarmc_more_tnt:more_tnt",
+                "is_hidden_in_commands": false
+            }
+        },
+        "components": {
+            "minecraft:geometry": {
+                "identifier": "minecraft:geometry.full_block"
+            },
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "douarmc_more_tnt:diamond_tnt_side"
+                },
+                "up": {
+                    "texture": "douarmc_more_tnt:diamond_tnt_top"
+                },
+                "down": {
+                    "texture": "douarmc_more_tnt:diamond_tnt_bottom"
+                }
+            },
+
+            "minecraft:light_dampening": 15,
+            "minecraft:redstone_consumer": {
+                "min_power": 1,
+                "propagates_power": false
+            }, 
+            "minecraft:redstone_conductivity": {
+                "allows_wire_to_step_down": true,
+                "redstone_conductor": true
+            },
+            "minecraft:tags": [
+                "douarmc_more_tnt:more_tnt"
+            ],
+            "minecraft:chest_obstruction": {
+                "obstruction_rule": "never"
+            },
+
+            "douarmc_more_tnt:more_tnt_activation": {}
+        }
+    }
+}

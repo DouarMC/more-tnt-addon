@@ -1,0 +1,14 @@
+{
+    "metadata": {
+        "type": "addon",
+        "id": "more_tnt",
+        "displayName": "More TNT",
+        "author": "DouarMC",
+        "minecraftProduct": "stable"
+    },
+    "options": {
+        "deploy": {
+            "prompt_to_launch_minecraft": false
+        }
+    }
+}
