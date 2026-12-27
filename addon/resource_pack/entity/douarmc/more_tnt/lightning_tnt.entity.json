@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.20",
+    "format_version": "1.26.70",
     "minecraft:client_entity": {
         "description": {
             "identifier": "douarmc_more_tnt:lightning_tnt",
@@ -11,6 +11,17 @@
             },
             "geometry": {
                 "default": "geometry.douarmc_more_tnt.full_block"
+            },
+            "particle_effects": {
+                "smoke": "minecraft:basic_smoke_particle"
+            },
+            "animations": {
+                "swell": "animation.douarmc_more_tnt.tnt.swell"
+            },
+            "scripts": {
+                "animate": [
+                    "swell"
+                ]
             },
             "render_controllers": ["controller.render.douarmc_more_tnt.more_tnt"]
         }

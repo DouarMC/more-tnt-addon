@@ -1,8 +1,8 @@
 {
-    "format_version": "1.26.20",
+    "format_version": "1.26.70",
     "minecraft:recipe_shapeless": {
         "description": {
-            "identifier": "douarmc_more_tnt:x10_tnt"
+            "identifier": "douarmc_more_tnt:diamond_tnt"
         },
         "tags": ["crafting_table"],
         "unlock": [
@@ -16,16 +16,12 @@
                 "count": 1
             },
             {
-                "item": "minecraft:sand",
-                "count": 4
-            },
-            {
-                "item": "minecraft:gunpowder",
-                "count": 4
+                "item": "minecraft:diamond",
+                "count": 8
             }
         ],
         "result": {
-            "item": "douarmc_more_tnt:x10_tnt",
+            "item": "douarmc_more_tnt:diamond_tnt",
             "count": 3
         }
     }

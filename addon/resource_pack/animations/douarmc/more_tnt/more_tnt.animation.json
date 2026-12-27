@@ -1,0 +1,18 @@
+{
+    "format_version": "1.26.70",
+    "animations": {
+        "animation.douarmc_more_tnt.tnt.swell": {
+            "loop": false,
+            "animation_length": 4.0,
+            "bones": {
+                "full_block": {
+                    "scale": {
+                        "0.0": [1.0, 1.0, 1.0],
+                        "3.5": [1.0, 1.0, 1.0],
+                        "4.0": [1.35, 1.35, 1.35]
+                    }
+                }
+            }
+        }
+    }
+}

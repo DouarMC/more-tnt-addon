@@ -5,6 +5,10 @@ import { IceExplosiveBehavior } from "../behaviors/IceExplosiveBehavior";
 import { LightningExplosiveBehavior } from "../behaviors/LightningExplosiveBehavior";
 import { MoreExplosiveBehavior } from "../behaviors/MoreExplosiveBehavior";
 
+/**
+ * Factory qui gère l'enregistrement et la récupération des comportements d'explosifs pour les More TNTs et Dynamites.
+ * Les instances retournées sont partagées (stateless) entre toutes les entités partageant une même famille.
+ */
 export class MoreExplosiveBehaviorFactory {
     /**
      * Map qui associe les familles d'entités aux comportements d'explosifs correspondants.
@@ -15,6 +19,10 @@ export class MoreExplosiveBehaviorFactory {
      * Initialise la factory en enregistrant les comportements d'explosifs.
      */
     public static init(): void {
+        if (this.behaviors.size > 0) {
+            return;
+        }
+
         const namespace = ScriptApi.NAMESPACE;
 
         this.behaviors.set(`${namespace}:diamond_explosive`, new DiamondExplosiveBehavior());
@@ -24,9 +32,9 @@ export class MoreExplosiveBehaviorFactory {
     }
 
     /**
-     * Crée un comportement d'explosif basé sur les familles d'entités fournies.
-     * @param entityFamilies Les familles d'entités à partir desquelles créer le comportement.
-     * @returns 
+     * Récupère le comportement d'explosif associé à la première famille correspondante.
+     * @param entityFamilies Les familles d'entités à inspecter.
+     * @returns Le comportement d'explosif correspondant, ou undefined si aucun comportement custom n'est enregistré.
      */
     public static create(entityFamilies: string[]): MoreExplosiveBehavior | undefined {
         for (const family of entityFamilies) {

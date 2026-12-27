@@ -4,7 +4,7 @@
     "description": "Addon for More TNT",
     "license": "MIT",
     "dependencies": {
-        "@minecraft/server": "^2.7.0",
+        "@minecraft/server": "2.12.0",
         "@minecraft/vanilla-data": "^1.26.21"
     },
     "type": "module"

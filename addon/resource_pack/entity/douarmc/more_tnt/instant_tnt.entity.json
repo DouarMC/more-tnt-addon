@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.20",
+    "format_version": "1.26.70",
     "minecraft:client_entity": {
         "description": {
             "identifier": "douarmc_more_tnt:instant_tnt",
@@ -11,6 +11,14 @@
             },
             "geometry": {
                 "default": "geometry.douarmc_more_tnt.full_block"
+            },
+            "animations": {
+                "swell": "animation.douarmc_more_tnt.tnt.swell"
+            },
+            "scripts": {
+                "animate": [
+                    "swell"
+                ]
             },
             "render_controllers": ["controller.render.douarmc_more_tnt.more_tnt"]
         }

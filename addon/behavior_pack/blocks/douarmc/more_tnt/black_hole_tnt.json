@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.20",
+    "format_version": "1.26.70",
     "minecraft:block": {
         "description": {
             "identifier": "douarmc_more_tnt:black_hole_tnt",
@@ -26,10 +26,8 @@
                 }
             },
 
-            "minecraft:light_dampening": 15,
             "minecraft:redstone_consumer": {
-                "min_power": 1,
-                "propagates_power": false
+                "min_power": 1
             }, 
             "minecraft:redstone_conductivity": {
                 "allows_wire_to_step_down": true,
@@ -40,6 +38,14 @@
             ],
             "minecraft:chest_obstruction": {
                 "obstruction_rule": "never"
+            },
+            "minecraft:map_color": [79, 41, 121],
+            "minecraft:sound": {
+                "sound": "grass"
+            },
+            "minecraft:flammable": {
+                "catch_chance_modifier": 15,
+                "destroy_chance_modifier": 0
             },
 
             "douarmc_more_tnt:more_tnt_activation": {}

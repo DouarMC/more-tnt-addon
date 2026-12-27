@@ -1,4 +1,4 @@
-pack.name=More TNT RP [v1.2.0] - By DouarMC
+pack.name=More TNT RP [v1.2.1] - By DouarMC
 pack.description=An add-on that adds up more TNT! - Created by DouarMC
 
 ## Blocks
@@ -16,6 +16,13 @@ entity.douarmc_more_tnt:instant_tnt.name=Instant TNT
 entity.douarmc_more_tnt:ice_tnt.name=Ice TNT
 entity.douarmc_more_tnt:lightning_tnt.name=Lightning TNT
 entity.douarmc_more_tnt:black_hole_tnt.name=Black Hole TNT
+entity.douarmc_more_tnt:dynamite.name=Dynamite
+entity.douarmc_more_tnt:x10_dynamite.name=x10 Dynamite
+entity.douarmc_more_tnt:diamond_dynamite.name=Diamond Dynamite
+entity.douarmc_more_tnt:instant_dynamite.name=Instant Dynamite
+entity.douarmc_more_tnt:ice_dynamite.name=Ice Dynamite
+entity.douarmc_more_tnt:lightning_dynamite.name=Lightning Dynamite
+entity.douarmc_more_tnt:black_hole_dynamite.name=Black Hole Dynamite
 
 ## Items
 item.douarmc_more_tnt:dynamite=Dynamite

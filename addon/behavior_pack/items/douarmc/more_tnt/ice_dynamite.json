@@ -1,5 +1,5 @@
 {
-    "format_version": "1.26.20",
+    "format_version": "1.26.70",
     "minecraft:item": {
         "description": {
             "identifier": "douarmc_more_tnt:ice_dynamite",
@@ -26,7 +26,8 @@
             },
             "minecraft:projectile": {
                 "projectile_entity": "douarmc_more_tnt:ice_dynamite"
-            }
+            },
+            "minecraft:max_stack_size": 16
         }
     }
 }

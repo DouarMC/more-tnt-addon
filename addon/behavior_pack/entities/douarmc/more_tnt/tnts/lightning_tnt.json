@@ -1,12 +1,12 @@
 {
-    "format_version": "1.26.20",
+    "format_version": "1.26.70",
     "minecraft:entity": {
         "description": {
             "identifier": "douarmc_more_tnt:lightning_tnt",
-            "runtime_identifier": "minecraft:tnt",
             "is_spawnable": false,
             "is_summonable": true
         },
+
         "component_groups": {
             "douarmc_more_tnt:from_explosion": {
                 "minecraft:explode": {
@@ -17,6 +17,7 @@
                 }
             }
         },
+        
         "components": {
             "minecraft:type_family": {
                 "family": [
@@ -31,13 +32,6 @@
                 "width": 0.98,
                 "height": 0.98
             },
-            "minecraft:explode": {
-                "fuse_length": 4,
-                "fuse_lit": true,
-                "power": 2,
-                "causes_fire": false
-            },
-            "minecraft:physics": {},
             "minecraft:conditional_bandwidth_optimization": {
                 "default_values": {
                     "max_optimized_distance": 80,
@@ -45,7 +39,22 @@
                     "use_motion_prediction_hints": true
                 }
             },
-            "minecraft:pushable_by_block": {}
+            "minecraft:explode": {
+                "causes_fire": false,
+                "fuse_length": 4,
+                "fuse_lit": true,
+                "power": 2
+            },
+            "minecraft:physics": {},
+            "minecraft:pushable_by_block": {},
+            "minecraft:damage_sensor": {
+                "triggers": {
+                    "cause": "all",
+                    "deals_damage": "no"
+                }
+            },
+            "minecraft:cannot_be_attacked": {},
+            "minecraft:body_rotation_blocked": {}
         },
         "events": {
             "douarmc_more_tnt:from_explosion": {
